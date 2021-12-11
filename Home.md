@@ -18,3 +18,7 @@ This is a project to demonstrate how to use Kafka with Spring Boot.
 ```
 ./kafka-server-start.sh ../config/server2.properties
 ```
+- Starting Kafka Console Consumer in order to see the messages arriving
+```
+./kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic library-events
+```
